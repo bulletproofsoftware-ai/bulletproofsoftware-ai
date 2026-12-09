@@ -35,6 +35,7 @@ Claude Code.
 | [bulletproof-governance-plugin](https://github.com/bulletproofsoftware-ai/bulletproof-governance-plugin) | An agent-governance framework for Claude Code: identity, trust, audit, policy, and memory governance. |
 | [bulletproof-compliance](https://github.com/bulletproofsoftware-ai/bulletproof-compliance) | A central compliance system: projects send evidence to one server, which keeps it in a tamper-evident ledger and generates NIST SSDF, SOC 2 change-management, AI provenance, SBOM/VEX and OSCAL documents. |
 | [bulletproof-runtime-security](https://github.com/bulletproofsoftware-ai/bulletproof-runtime-security) | Runtime security and SOC2-style evidence for AI agents: identity, behavior, threats, and memory integrity. |
+| [bulletproof-authz-broker](https://github.com/BulletproofSoftwareAI/bulletproof-authz-broker) | Agent authorization control plane: decides what an authenticated agent may do (four-axis grants, delegation, brokered credentials) and keeps a signed, hash-chained record of every decision. The A2A gateway enforces it. |
 | [bulletproof-codehardener](https://github.com/bulletproofsoftware-ai/bulletproof-codehardener) | Security assurance platform for AI-first developers: open-source security tools behind one interface that coding agents call through MCP. |
 | [bulletproof-validation-gate](https://github.com/bulletproofsoftware-ai/bulletproof-validation-gate) | A Claude Code Stop hook that refuses unverified "done" claims — an adversarial verifier for completion. |
 
